@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: albeniz
+
+# Change Actuator base URI
+management:
+  endpoints:
+    web:
+      base-path: /tooling
+
+## Change Server base context
+server:
+  error.whitelabel.enabled: false
+  servlet:
+    context-path: /albeniz
